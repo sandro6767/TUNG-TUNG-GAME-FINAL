@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta charset="UTF-8">
+    <title>Tung Tung Game - Mode Enfer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="jeu">
+    <h1> Tung Tung Game</h1>
+    
+    <p> score : <span id="score">0</span> <span id="message"></span> </p>
+    <p> vies : <span id="vies">3</span> | Niveau : <span id="niveauAffiche">1</span> </p>
+
+    <div id="zone">
+      <img id="zone" src="tung.jpg" alt="Testé par Sandro">
+      <div id="rouge"></div>
+      <div id="bleu"></div>
+      <div id="explosif"></div>
+      <div id="explosif2" style="display: none;"></div>
+    </div>
+	
+    <div id="commands">
+      <button id="g">gauche</button>
+      <button id="d">droite</button>
+    </div>
+
+    <div id="menu">
+      <button id="btnMusic">MUSIC</button>
+      <button id="rejouer">REJOUER</button>
+    </div>
+    <p><small>Astuce : Maintenez <b>Ctrl</b> + Flèches pour vous déplacer plus vite !</small></p>
+  </section>
+
+<audio id="music" loop>
+  <source src="just the way you are.mp3" type="audio/mpeg">
+</audio>	
+<div>Voici la preuve que rien n'est impossible! (Battu par Sandro)</div>
+<div class="aura"> 
+  <img src="sandroaura.png" alt="Testé par Sandro">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
